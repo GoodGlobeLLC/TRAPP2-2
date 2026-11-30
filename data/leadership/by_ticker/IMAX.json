@@ -1,6 +1,6 @@
 {
   "ticker": "IMAX",
-  "fetchedAt": "2026-11-23T15:35:36.714766Z",
+  "fetchedAt": "2026-11-30T16:24:04.959221Z",
   "people": [
     {
       "qid": "Q36395056",
@@ -38,9 +38,9 @@
         "occupations": [
           "producer",
           "director",
+          "film producer",
           "film director",
           "inventor",
-          "film producer",
           "screenwriter"
         ],
         "education": [
