@@ -1,6 +1,6 @@
 {
   "ticker": "WBA",
-  "fetchedAt": "2026-11-23T18:00:56.477226Z",
+  "fetchedAt": "2026-11-30T19:10:01.657816Z",
   "people": [
     {
       "qid": "Q3497982",
@@ -14,10 +14,10 @@
         "birthPlace": "Pescara",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Stefano%20Pessina%20bluebackground.jpg",
         "occupations": [
-          "chief executive officer",
           "entrepreneur",
+          "engineer",
           "businessperson",
-          "engineer"
+          "chief executive officer"
         ],
         "education": [
           "Polytechnic University of Milan"
@@ -65,9 +65,9 @@
         "image": null,
         "occupations": [],
         "education": [
-          "Birla Institute of Technology and Science",
           "Carnegie Mellon University",
-          "University of Massachusetts Amherst"
+          "University of Massachusetts Amherst",
+          "Birla Institute of Technology and Science"
         ],
         "employers": [
           {
@@ -226,15 +226,15 @@
         "birthPlace": "Detroit",
         "image": null,
         "occupations": [
-          "businessperson",
-          "chemist"
+          "chemist",
+          "businessperson"
         ],
         "education": [
+          "Stanford Law School",
           "University of Chicago",
           "Spelman College",
           "Cass Technical High School",
           "Booth School of Business",
-          "Stanford Law School",
           "University of Pennsylvania"
         ],
         "employers": [
@@ -290,10 +290,10 @@
           "economist"
         ],
         "education": [
-          "The Wharton School",
-          "West Virginia University",
           "University of Pennsylvania",
-          "West Virginia University School of Medicine"
+          "West Virginia University School of Medicine",
+          "The Wharton School",
+          "West Virginia University"
         ],
         "employers": [],
         "positions": [
@@ -318,10 +318,10 @@
         "birthPlace": "Pescara",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Stefano%20Pessina%20bluebackground.jpg",
         "occupations": [
-          "chief executive officer",
           "entrepreneur",
+          "engineer",
           "businessperson",
-          "engineer"
+          "chief executive officer"
         ],
         "education": [
           "Polytechnic University of Milan"
@@ -380,10 +380,10 @@
           "lawyer"
         ],
         "education": [
+          "University of Michigan",
           "Northfield Mount Hermon School",
           "University of Chicago Laboratory Schools",
           "University of Michigan Law School",
-          "University of Michigan",
           "Stanford University"
         ],
         "employers": [],

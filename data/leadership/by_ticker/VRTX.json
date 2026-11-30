@@ -1,6 +1,6 @@
 {
   "ticker": "VRTX",
-  "fetchedAt": "2026-11-23T18:00:56.476581Z",
+  "fetchedAt": "2026-11-30T19:10:01.657169Z",
   "people": [
     {
       "qid": "Q75692161",
@@ -17,8 +17,8 @@
           "business executive"
         ],
         "education": [
-          "Harvard University",
-          "Boston University School of Medicine"
+          "Boston University School of Medicine",
+          "Harvard University"
         ],
         "employers": [
           {
