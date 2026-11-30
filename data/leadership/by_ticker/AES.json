@@ -1,6 +1,6 @@
 {
   "ticker": "AES",
-  "fetchedAt": "2026-11-23T14:03:56.049301Z",
+  "fetchedAt": "2026-11-30T14:54:59.895180Z",
   "people": [
     {
       "qid": "Q125432523",
@@ -443,8 +443,8 @@
         "occupations": [
           "journalist",
           "writer",
-          "economist",
-          "politician"
+          "politician",
+          "economist"
         ],
         "education": [
           "Massachusetts Institute of Technology",
