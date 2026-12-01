@@ -1,7 +1,7 @@
 {
   "ticker": "AZN",
   "qid": "Q731938",
-  "fetchedAt": "2026-11-01T09:12:12.583085Z",
+  "fetchedAt": "2026-12-01T19:24:18.495080Z",
   "source": "wikidata",
   "name": "AstraZeneca",
   "description": "British-Swedish pharmaceutical company",
@@ -10,7 +10,7 @@
   "inception": "1913-01-01",
   "employees": 70600,
   "industry": "pharmaceutical industry",
-  "headquarters": "Cambridge Biomedical Campus",
+  "headquarters": "Cambridge",
   "executives": [
     {
       "name": "Pascal Soriot",

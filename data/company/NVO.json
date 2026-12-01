@@ -1,7 +1,7 @@
 {
   "ticker": "NVO",
   "qid": "Q818846",
-  "fetchedAt": "2026-11-01T09:11:59.339197Z",
+  "fetchedAt": "2026-12-01T19:24:09.799725Z",
   "source": "wikidata",
   "name": "Novo",
   "description": "Danish pharmaceutical company",
@@ -34,19 +34,28 @@
   ],
   "products": [
     {
+      "name": "Insulin degludec"
+    },
+    {
+      "name": "preproinsulin"
+    },
+    {
+      "name": "growth hormone"
+    },
+    {
+      "name": "semaglutide"
+    },
+    {
+      "name": "turoctocog alfa"
+    },
+    {
       "name": "liraglutide"
     },
     {
       "name": "sex steroid"
     },
     {
-      "name": "turoctocog alfa"
-    },
-    {
-      "name": "Insulin degludec"
-    },
-    {
-      "name": "preproinsulin"
+      "name": "Insulin degludec/insulin aspart"
     },
     {
       "name": "recombinant factor VIIa"
@@ -59,15 +68,6 @@
     },
     {
       "name": "insulin aspart"
-    },
-    {
-      "name": "Insulin degludec/insulin aspart"
-    },
-    {
-      "name": "growth hormone"
-    },
-    {
-      "name": "semaglutide"
     },
     {
       "name": "insulin detemir"

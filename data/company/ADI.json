@@ -1,7 +1,7 @@
 {
   "ticker": "ADI",
   "qid": "Q3895",
-  "fetchedAt": "2026-11-01T09:02:03.815422Z",
+  "fetchedAt": "2026-12-01T19:07:08.246603Z",
   "source": "wikidata",
   "name": "Adidas AG",
   "description": "German multinational corporation",
@@ -25,6 +25,9 @@
   ],
   "products": [
     {
+      "name": "sports equipment"
+    },
+    {
       "name": "sportswear"
     },
     {
@@ -32,9 +35,6 @@
     },
     {
       "name": "personal care product"
-    },
-    {
-      "name": "sports equipment"
     }
   ],
   "countries": []
