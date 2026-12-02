@@ -4,9 +4,9 @@
   "confidence": 0.981,
   "scores": {
     "macro": 0.13,
-    "liquidity": -0.234,
-    "volatility": 0.373,
-    "valuation": -0.214,
+    "liquidity": -0.215,
+    "volatility": 0.435,
+    "valuation": -0.213,
     "trend": 0.336,
     "breadth": 0.636,
     "commodity": -0.158,
@@ -23,12 +23,12 @@
     "crypto": 1.0
   },
   "current_probabilities": {
-    "expansion": 0.1827,
-    "risk_on_melt_up": 0.0175,
-    "inflation_shock": 0.0463,
-    "recession_fear": 0.0082,
-    "risk_off": 0.0774,
-    "neutral": 0.6678
+    "expansion": 0.197,
+    "risk_on_melt_up": 0.0201,
+    "inflation_shock": 0.0419,
+    "recession_fear": 0.007,
+    "risk_off": 0.0687,
+    "neutral": 0.6653
   },
   "drivers": [
     {
@@ -47,9 +47,9 @@
     },
     {
       "signal": "volatility",
-      "score": 0.373,
+      "score": 0.435,
       "confidence": 1.0,
-      "weight": 0.373,
+      "weight": 0.435,
       "direction": "bullish"
     }
   ],
@@ -61,19 +61,19 @@
     },
     "liquidity": {
       "t10y2y": 0.19,
-      "hy_spread": 3.68,
-      "hy_spread_z": 1.91,
+      "hy_spread": 3.6,
+      "hy_spread_z": 1.67,
       "hyg_minus_lqd_1m": -0.0018
     },
     "volatility": {
-      "vix_level": 23.81,
-      "vix9d_over_vix": 0.8152
+      "vix_level": 21.96,
+      "vix9d_over_vix": 0.8839
     },
     "valuation": {
       "spy_pe": 23.48,
       "earnings_yield": 0.0426,
-      "real_10y": 0.0086,
-      "fed_model_spread": 0.034
+      "real_10y": 0.0085,
+      "fed_model_spread": 0.0341
     },
     "trend": {
       "spy_price": 739.05,
@@ -100,5 +100,93 @@
       "n_components": 3
     }
   },
-  "computed_at": "2026-12-02T11:41:24+00:00"
+  "computed_at": "2026-12-02T13:11:32+00:00",
+  "transitions": {
+    "1_step": {
+      "expansion": 0.2031,
+      "risk_on_melt_up": 0.0156,
+      "inflation_shock": 0.0156,
+      "recession_fear": 0.0156,
+      "risk_off": 0.0469,
+      "neutral": 0.7031
+    },
+    "5_step": {
+      "expansion": 0.3509,
+      "risk_on_melt_up": 0.1021,
+      "inflation_shock": 0.0302,
+      "recession_fear": 0.0302,
+      "risk_off": 0.0662,
+      "neutral": 0.4203
+    },
+    "20_step": {
+      "expansion": 0.335,
+      "risk_on_melt_up": 0.1705,
+      "inflation_shock": 0.0318,
+      "recession_fear": 0.0318,
+      "risk_off": 0.0649,
+      "neutral": 0.3659
+    }
+  },
+  "stationary": {
+    "expansion": 0.3341,
+    "risk_on_melt_up": 0.1728,
+    "inflation_shock": 0.0319,
+    "recession_fear": 0.0319,
+    "risk_off": 0.0649,
+    "neutral": 0.3645
+  },
+  "expected_persistence_days": 3.4,
+  "transition_matrix": [
+    [
+      0.6885,
+      0.0328,
+      0.0164,
+      0.0164,
+      0.0164,
+      0.2295
+    ],
+    [
+      0.0811,
+      0.8108,
+      0.027,
+      0.027,
+      0.027,
+      0.027
+    ],
+    [
+      0.1667,
+      0.1667,
+      0.1667,
+      0.1667,
+      0.1667,
+      0.1667
+    ],
+    [
+      0.1667,
+      0.1667,
+      0.1667,
+      0.1667,
+      0.1667,
+      0.1667
+    ],
+    [
+      0.0833,
+      0.0833,
+      0.0833,
+      0.0833,
+      0.4167,
+      0.25
+    ],
+    [
+      0.2031,
+      0.0156,
+      0.0156,
+      0.0156,
+      0.0469,
+      0.7031
+    ]
+  ],
+  "transition_observation_count": 150,
+  "transition_warning": null,
+  "transitions_computed_at": "2026-12-02T13:11:32+00:00"
 }
