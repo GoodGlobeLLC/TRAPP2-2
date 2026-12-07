@@ -1,6 +1,6 @@
 {
   "ticker": "MRNA",
-  "fetchedAt": "2026-11-30T16:24:04.967994Z",
+  "fetchedAt": "2026-12-07T16:31:07.487863Z",
   "people": [
     {
       "qid": "Q90959587",
@@ -55,7 +55,7 @@
         "qid": "Q16580195",
         "name": "Israel Ruiz",
         "dateOfBirth": "1971-01-01",
-        "birthPlace": null,
+        "birthPlace": "L'Hospitalet de Llobregat",
         "image": null,
         "occupations": [
           "engineer"
@@ -77,10 +77,10 @@
         "birthPlace": "Beirut",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Noubar%20Afeyan%20at%20Global%20Innovation%20Forum%202022%2C%20Yerevan%2C%20Armenia%20by%20Xelgen.jpg",
         "occupations": [
+          "inventor",
           "entrepreneur",
-          "businessperson",
           "donor",
-          "inventor"
+          "businessperson"
         ],
         "education": [
           "McGill University",
@@ -169,11 +169,11 @@
         "birthPlace": "Albany",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Langer.jpg",
         "occupations": [
+          "chemical engineer",
           "university teacher",
           "biotechnologist",
-          "chemical engineer",
-          "biochemist",
           "engineer",
+          "biochemist",
           "inventor"
         ],
         "education": [
@@ -184,12 +184,12 @@
         ],
         "employers": [
           {
-            "company": "Harvard University",
+            "company": "Massachusetts Institute of Technology",
             "start": null,
             "end": null
           },
           {
-            "company": "Massachusetts Institute of Technology",
+            "company": "Harvard University",
             "start": null,
             "end": null
           }
@@ -209,9 +209,9 @@
         "birthPlace": "Haifa",
         "image": null,
         "occupations": [
+          "professor",
           "researcher",
-          "physician",
-          "professor"
+          "physician"
         ],
         "education": [
           "Hebrew Reali School",

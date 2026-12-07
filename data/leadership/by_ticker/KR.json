@@ -1,6 +1,6 @@
 {
   "ticker": "KR",
-  "fetchedAt": "2026-11-30T16:24:04.963778Z",
+  "fetchedAt": "2026-12-07T16:31:07.486458Z",
   "people": [
     {
       "qid": "Q26899142",
@@ -36,8 +36,8 @@
           "business executive"
         ],
         "education": [
-          "Harvard University",
-          "Harvard Business School"
+          "Harvard Business School",
+          "Harvard University"
         ],
         "employers": [],
         "positions": []
@@ -101,8 +101,8 @@
           "businessperson"
         ],
         "education": [
-          "Harvard Business School",
-          "Brown University"
+          "Brown University",
+          "Harvard Business School"
         ],
         "employers": [],
         "positions": []
@@ -123,8 +123,8 @@
           "businessperson"
         ],
         "education": [
-          "Columbia University School of General Studies",
-          "University of California, Berkeley"
+          "University of California, Berkeley",
+          "Columbia University School of General Studies"
         ],
         "employers": [],
         "positions": []
@@ -167,9 +167,9 @@
           "businessperson"
         ],
         "education": [
-          "Ivey Business School",
           "University of Western Ontario",
-          "Harvard Business School"
+          "Harvard Business School",
+          "Ivey Business School"
         ],
         "employers": [],
         "positions": []
