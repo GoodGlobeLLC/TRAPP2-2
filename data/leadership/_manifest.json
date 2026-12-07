@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-07T16:31:07.490733Z",
-  "totalPeople": 276,
+  "generatedAt": "2026-12-07T19:03:20.970552Z",
+  "totalPeople": 277,
   "totalTickers": 85,
-  "lastRangeFilter": "H-M",
-  "thisRunPeople": 26,
-  "thisRunTickers": 48,
+  "lastRangeFilter": "N-Z",
+  "thisRunPeople": 79,
+  "thisRunTickers": 93,
   "index": [
     {
       "qid": "Q29152660",
@@ -162,7 +162,7 @@
       "name": "Inderpal Bhandari",
       "slug": "inderpal-bhandari",
       "tickers": [
-        "AES"
+        "WBA"
       ],
       "positionsCount": 1,
       "employersCount": 2
@@ -2816,6 +2816,16 @@
       ],
       "positionsCount": 0,
       "employersCount": 4
+    },
+    {
+      "qid": "Q108777264",
+      "name": "Kenta Kon",
+      "slug": "kenta-kon",
+      "tickers": [
+        "TM"
+      ],
+      "positionsCount": 0,
+      "employersCount": 1
     }
   ]
 }
