@@ -1,6 +1,6 @@
 {
   "ticker": "BRK.B",
-  "fetchedAt": "2026-11-30T14:54:59.903338Z",
+  "fetchedAt": "2026-12-07T15:23:32.159697Z",
   "people": [
     {
       "qid": "Q47168572",
@@ -61,10 +61,10 @@
         "birthPlace": "Omaha",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Howard%20Buffett%20unveiled%20a%20plaque%20dedicated%20to%20himself%2C%20as%20an%20American%20philanthropist%2C%20on%20the%20Walk%20of%20the%20Brave%20in%20Kyiv%2C%20Ukraine%20on%2018%3BDecember%202023%20%28cropped%29.jpg",
         "occupations": [
-          "photographer",
           "sheriff",
-          "writer",
           "entrepreneur",
+          "writer",
+          "photographer",
           "farmer"
         ],
         "education": [
@@ -83,206 +83,6 @@
             "company": null,
             "start": "1993-06-11",
             "end": "2026-01-01"
-          }
-        ]
-      }
-    },
-    {
-      "qid": "Q114351258",
-      "name": "Chris Davis",
-      "role_at_company": "Board Member",
-      "source_field": "board",
-      "career": {
-        "qid": "Q114351258",
-        "name": "Chris Davis",
-        "dateOfBirth": null,
-        "birthPlace": null,
-        "image": null,
-        "occupations": [],
-        "education": [
-          "University of St Andrews"
-        ],
-        "employers": [],
-        "positions": [
-          {
-            "title": "board of directors member",
-            "company": null,
-            "start": "2021-10-20",
-            "end": null
-          }
-        ]
-      }
-    },
-    {
-      "qid": "Q107933095",
-      "name": "Meryl B. Witmer",
-      "role_at_company": "Board Member",
-      "source_field": "board",
-      "career": {
-        "qid": "Q107933095",
-        "name": "Meryl B. Witmer",
-        "dateOfBirth": null,
-        "birthPlace": null,
-        "image": null,
-        "occupations": [],
-        "education": [
-          "University of Virginia"
-        ],
-        "employers": [],
-        "positions": [
-          {
-            "title": "board of directors member",
-            "company": null,
-            "start": "2013-05-04",
-            "end": null
-          }
-        ]
-      }
-    },
-    {
-      "qid": "Q3498872",
-      "name": "Steve Burke",
-      "role_at_company": "Board Member",
-      "source_field": "board",
-      "career": {
-        "qid": "Q3498872",
-        "name": "Steve Burke",
-        "dateOfBirth": "1958-08-14",
-        "birthPlace": "Birmingham",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Steve%20burke%20comcast%20coo.jpg",
-        "occupations": [
-          "businessperson",
-          "chief executive officer"
-        ],
-        "education": [
-          "Colgate University",
-          "Harvard Business School",
-          "Harvard University"
-        ],
-        "employers": [
-          {
-            "company": "NBCUniversal",
-            "start": "2011-01-01",
-            "end": "2020-01-01"
-          }
-        ],
-        "positions": [
-          {
-            "title": "board of directors member",
-            "company": null,
-            "start": "2009-12-22",
-            "end": null
-          },
-          {
-            "title": "board of directors member",
-            "company": null,
-            "start": "2004-01-01",
-            "end": null
-          }
-        ]
-      }
-    },
-    {
-      "qid": "Q918630",
-      "name": "Charlie Munger",
-      "role_at_company": "Board Member",
-      "source_field": "board",
-      "career": {
-        "qid": "Q918630",
-        "name": "Charlie Munger",
-        "dateOfBirth": "1924-01-01",
-        "birthPlace": "Omaha",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Charlie%20Munger%20%28cropped%29.jpg",
-        "occupations": [
-          "investor"
-        ],
-        "education": [
-          "Omaha Central High School",
-          "California Institute of Technology",
-          "Harvard Law School",
-          "University of Michigan College of Literature, Science, and the Arts"
-        ],
-        "employers": [
-          {
-            "company": "Berkshire Hathaway",
-            "start": null,
-            "end": null
-          }
-        ],
-        "positions": [
-          {
-            "title": "board of directors member",
-            "company": null,
-            "start": "1997-01-01",
-            "end": "2023-11-28"
-          },
-          {
-            "title": "board of directors member",
-            "company": null,
-            "start": "1978-01-01",
-            "end": "2023-11-28"
-          }
-        ]
-      }
-    },
-    {
-      "qid": "Q516550",
-      "name": "Kenneth Chenault",
-      "role_at_company": "Board Member",
-      "source_field": "board",
-      "career": {
-        "qid": "Q516550",
-        "name": "Kenneth Chenault",
-        "dateOfBirth": "1951-06-02",
-        "birthPlace": "Mineola",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Kenneth%20Chenault.jpg",
-        "occupations": [
-          "venture capitalist",
-          "chief executive officer",
-          "entrepreneur",
-          "businessperson",
-          "lawyer"
-        ],
-        "education": [
-          "The Waldorf School of Garden City",
-          "Bowdoin College",
-          "Harvard Law School"
-        ],
-        "employers": [
-          {
-            "company": "General Catalyst",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "American Express",
-            "start": "1981-01-01",
-            "end": "2018-02-01"
-          },
-          {
-            "company": "Bain & Company",
-            "start": null,
-            "end": null
-          }
-        ],
-        "positions": [
-          {
-            "title": "board of directors member",
-            "company": null,
-            "start": "2018-01-01",
-            "end": null
-          },
-          {
-            "title": "board of directors member",
-            "company": null,
-            "start": "2020-05-02",
-            "end": null
-          },
-          {
-            "title": "chief executive officer",
-            "company": null,
-            "start": "2001-01-01",
-            "end": "2018-02-01"
           }
         ]
       }
@@ -489,39 +289,106 @@
       }
     },
     {
-      "qid": "Q47213",
-      "name": "Warren Buffett",
+      "qid": "Q918630",
+      "name": "Charlie Munger",
       "role_at_company": "Board Member",
       "source_field": "board",
       "career": {
-        "qid": "Q47213",
-        "name": "Warren Buffett",
-        "dateOfBirth": "1930-08-30",
+        "qid": "Q918630",
+        "name": "Charlie Munger",
+        "dateOfBirth": "1924-01-01",
         "birthPlace": "Omaha",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Warren%20Buffett%20at%20the%202015%20SelectUSA%20Investment%20Summit.jpg",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Charlie%20Munger%20%28cropped%29.jpg",
         "occupations": [
-          "broker-dealer",
-          "financier",
-          "chief executive officer",
-          "shareholder",
-          "economist",
-          "entrepreneur"
+          "investor"
         ],
         "education": [
-          "New York Institute of Finance",
-          "Jackson-Reed High School",
-          "University of Nebraska\u2013Lincoln",
-          "The Wharton School",
-          "Columbia Business School",
-          "University of Pennsylvania"
+          "Omaha Central High School",
+          "California Institute of Technology",
+          "Harvard Law School",
+          "University of Michigan College of Literature, Science, and the Arts"
         ],
-        "employers": [],
+        "employers": [
+          {
+            "company": "Berkshire Hathaway",
+            "start": null,
+            "end": null
+          }
+        ],
         "positions": [
+          {
+            "title": "board of directors member",
+            "company": null,
+            "start": "1997-01-01",
+            "end": "2023-11-28"
+          },
+          {
+            "title": "board of directors member",
+            "company": null,
+            "start": "1978-01-01",
+            "end": "2023-11-28"
+          }
+        ]
+      }
+    },
+    {
+      "qid": "Q516550",
+      "name": "Kenneth Chenault",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q516550",
+        "name": "Kenneth Chenault",
+        "dateOfBirth": "1951-06-02",
+        "birthPlace": "Mineola",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Kenneth%20Chenault.jpg",
+        "occupations": [
+          "venture capitalist",
+          "entrepreneur",
+          "chief executive officer",
+          "lawyer",
+          "businessperson"
+        ],
+        "education": [
+          "Harvard Law School",
+          "The Waldorf School of Garden City",
+          "Bowdoin College"
+        ],
+        "employers": [
+          {
+            "company": "General Catalyst",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "American Express",
+            "start": "1981-01-01",
+            "end": "2018-02-01"
+          },
+          {
+            "company": "Bain & Company",
+            "start": null,
+            "end": null
+          }
+        ],
+        "positions": [
+          {
+            "title": "board of directors member",
+            "company": null,
+            "start": "2018-01-01",
+            "end": null
+          },
+          {
+            "title": "board of directors member",
+            "company": null,
+            "start": "2020-05-02",
+            "end": null
+          },
           {
             "title": "chief executive officer",
             "company": null,
-            "start": "1970-01-01",
-            "end": "2026-01-01"
+            "start": "2001-01-01",
+            "end": "2018-02-01"
           }
         ]
       }
@@ -568,10 +435,10 @@
         "birthPlace": "Omaha",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Howard%20Buffett%20unveiled%20a%20plaque%20dedicated%20to%20himself%2C%20as%20an%20American%20philanthropist%2C%20on%20the%20Walk%20of%20the%20Brave%20in%20Kyiv%2C%20Ukraine%20on%2018%3BDecember%202023%20%28cropped%29.jpg",
         "occupations": [
-          "photographer",
           "sheriff",
-          "writer",
           "entrepreneur",
+          "writer",
+          "photographer",
           "farmer"
         ],
         "education": [
@@ -609,9 +476,9 @@
           "businessperson"
         ],
         "education": [
-          "Harvard Business School",
           "Harvard University",
-          "Indian Institute of Technology Kharagpur"
+          "Indian Institute of Technology Kharagpur",
+          "Harvard Business School"
         ],
         "employers": [
           {
@@ -656,6 +523,49 @@
             "company": null,
             "start": "2003-05-08",
             "end": "2022-02-14"
+          }
+        ]
+      }
+    },
+    {
+      "qid": "Q3498872",
+      "name": "Steve Burke",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q3498872",
+        "name": "Steve Burke",
+        "dateOfBirth": "1958-08-14",
+        "birthPlace": "Birmingham",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Steve%20burke%20comcast%20coo.jpg",
+        "occupations": [
+          "chief executive officer",
+          "businessperson"
+        ],
+        "education": [
+          "Colgate University",
+          "Harvard University",
+          "Harvard Business School"
+        ],
+        "employers": [
+          {
+            "company": "NBCUniversal",
+            "start": "2011-01-01",
+            "end": "2020-01-01"
+          }
+        ],
+        "positions": [
+          {
+            "title": "board of directors member",
+            "company": null,
+            "start": "2009-12-22",
+            "end": null
+          },
+          {
+            "title": "board of directors member",
+            "company": null,
+            "start": "2004-01-01",
+            "end": null
           }
         ]
       }
@@ -709,6 +619,102 @@
             "company": null,
             "start": "2022-12-19",
             "end": null
+          }
+        ]
+      }
+    },
+    {
+      "qid": "Q114351258",
+      "name": "Chris Davis",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q114351258",
+        "name": "Chris Davis",
+        "dateOfBirth": null,
+        "birthPlace": null,
+        "image": null,
+        "occupations": [],
+        "education": [
+          "University of St Andrews"
+        ],
+        "employers": [],
+        "positions": [
+          {
+            "title": "board of directors member",
+            "company": null,
+            "start": "2021-10-20",
+            "end": null
+          }
+        ]
+      }
+    },
+    {
+      "qid": "Q107933095",
+      "name": "Meryl B. Witmer",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q107933095",
+        "name": "Meryl B. Witmer",
+        "dateOfBirth": null,
+        "birthPlace": null,
+        "image": null,
+        "occupations": [],
+        "education": [
+          "University of Virginia"
+        ],
+        "employers": [],
+        "positions": [
+          {
+            "title": "board of directors member",
+            "company": null,
+            "start": "2013-05-04",
+            "end": null
+          }
+        ]
+      }
+    },
+    {
+      "qid": "Q47213",
+      "name": "Warren Buffett",
+      "role_at_company": "Board Member",
+      "source_field": "board",
+      "career": {
+        "qid": "Q47213",
+        "name": "Warren Buffett",
+        "dateOfBirth": "1930-08-30",
+        "birthPlace": "Omaha",
+        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Warren%20Buffett%20at%20the%202015%20SelectUSA%20Investment%20Summit%20%28cropped%29.jpg",
+        "occupations": [
+          "chief executive officer",
+          "shareholder",
+          "broker-dealer",
+          "financier",
+          "economist",
+          "entrepreneur"
+        ],
+        "education": [
+          "University of Pennsylvania",
+          "New York Institute of Finance",
+          "Jackson-Reed High School",
+          "University of Nebraska\u2013Lincoln",
+          "The Wharton School",
+          "Columbia Business School"
+        ],
+        "employers": [],
+        "positions": [
+          {
+            "title": "chairperson",
+            "company": null,
+            "start": "1971-01-01",
+            "end": "2026-01-01"
+          },
+          {
+            "title": "chief executive officer",
+            "company": null,
+            "start": "1971-01-01",
+            "end": "2026-01-01"
           }
         ]
       }

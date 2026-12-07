@@ -1,6 +1,6 @@
 {
   "ticker": "GSK",
-  "fetchedAt": "2026-11-30T14:54:59.915816Z",
+  "fetchedAt": "2026-12-07T15:23:32.164221Z",
   "people": [
     {
       "qid": "Q27058352",
@@ -18,8 +18,8 @@
           "businessperson"
         ],
         "education": [
-          "University of Oxford",
-          "St Swithun's School"
+          "St Swithun's School",
+          "University of Oxford"
         ],
         "employers": [
           {
@@ -76,8 +76,8 @@
         "birthPlace": "United Kingdom",
         "image": null,
         "occupations": [
-          "banker",
-          "entrepreneur"
+          "entrepreneur",
+          "banker"
         ],
         "education": [
           "INSEAD",

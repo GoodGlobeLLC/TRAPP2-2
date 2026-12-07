@@ -3,29 +3,35 @@
   "name": "Warren Buffett",
   "dateOfBirth": "1930-08-30",
   "birthPlace": "Omaha",
-  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Warren%20Buffett%20at%20the%202015%20SelectUSA%20Investment%20Summit.jpg",
+  "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Warren%20Buffett%20at%20the%202015%20SelectUSA%20Investment%20Summit%20%28cropped%29.jpg",
   "occupations": [
-    "broker-dealer",
-    "financier",
     "chief executive officer",
     "shareholder",
+    "broker-dealer",
+    "financier",
     "economist",
     "entrepreneur"
   ],
   "education": [
+    "University of Pennsylvania",
     "New York Institute of Finance",
     "Jackson-Reed High School",
     "University of Nebraska\u2013Lincoln",
     "The Wharton School",
-    "Columbia Business School",
-    "University of Pennsylvania"
+    "Columbia Business School"
   ],
   "employers": [],
   "positions": [
     {
+      "title": "chairperson",
+      "company": null,
+      "start": "1971-01-01",
+      "end": "2026-01-01"
+    },
+    {
       "title": "chief executive officer",
       "company": null,
-      "start": "1970-01-01",
+      "start": "1971-01-01",
       "end": "2026-01-01"
     }
   ],

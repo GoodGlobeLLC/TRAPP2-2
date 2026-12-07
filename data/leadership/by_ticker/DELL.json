@@ -1,6 +1,6 @@
 {
   "ticker": "DELL",
-  "fetchedAt": "2026-11-30T14:54:59.911032Z",
+  "fetchedAt": "2026-12-07T15:23:32.162792Z",
   "people": [
     {
       "qid": "Q218630",
@@ -14,9 +14,9 @@
         "birthPlace": "Houston",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Dell%202010.jpg",
         "occupations": [
+          "philanthropist",
           "financier",
           "investor",
-          "philanthropist",
           "chief executive officer",
           "entrepreneur",
           "computer scientist",
@@ -74,11 +74,11 @@
           "business executive"
         ],
         "education": [
+          "Northwestern University",
+          "Tufts University",
           "Tufts University School of Engineering",
           "Tower Hill School",
-          "Kellogg School of Management",
-          "Northwestern University",
-          "Tufts University"
+          "Kellogg School of Management"
         ],
         "employers": [
           {
@@ -112,9 +112,9 @@
         "birthPlace": "Houston",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Dell%202010.jpg",
         "occupations": [
+          "philanthropist",
           "financier",
           "investor",
-          "philanthropist",
           "chief executive officer",
           "entrepreneur",
           "computer scientist",
@@ -144,7 +144,7 @@
         "qid": "Q109728193",
         "name": "David Grain",
         "dateOfBirth": "1962-05-31",
-        "birthPlace": null,
+        "birthPlace": "Brooklyn",
         "image": null,
         "occupations": [
           "businessperson",
@@ -170,8 +170,8 @@
         "birthPlace": "L\u00fcbeck",
         "image": null,
         "occupations": [
-          "board member",
-          "businessperson"
+          "businessperson",
+          "board member"
         ],
         "education": [
           "Georgetown University"
@@ -265,9 +265,9 @@
         "birthPlace": "Houston",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Dell%202010.jpg",
         "occupations": [
+          "philanthropist",
           "financier",
           "investor",
-          "philanthropist",
           "chief executive officer",
           "entrepreneur",
           "computer scientist",

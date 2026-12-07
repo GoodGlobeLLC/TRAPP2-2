@@ -2,12 +2,12 @@
   "qid": "Q26836942",
   "name": "Eva Berneke",
   "dateOfBirth": "1969-04-22",
-  "birthPlace": null,
+  "birthPlace": "Copenhagen",
   "image": null,
   "occupations": [
-    "engineer",
+    "manager",
     "businessperson",
-    "manager"
+    "engineer"
   ],
   "education": [
     "Technical University of Denmark",
