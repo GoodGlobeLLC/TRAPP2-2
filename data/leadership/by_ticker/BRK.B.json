@@ -1,6 +1,6 @@
 {
   "ticker": "BRK.B",
-  "fetchedAt": "2026-12-07T15:23:32.159697Z",
+  "fetchedAt": "2026-12-14T20:25:57.959935Z",
   "people": [
     {
       "qid": "Q47168572",
@@ -62,9 +62,9 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Howard%20Buffett%20unveiled%20a%20plaque%20dedicated%20to%20himself%2C%20as%20an%20American%20philanthropist%2C%20on%20the%20Walk%20of%20the%20Brave%20in%20Kyiv%2C%20Ukraine%20on%2018%3BDecember%202023%20%28cropped%29.jpg",
         "occupations": [
           "sheriff",
-          "entrepreneur",
           "writer",
           "photographer",
+          "entrepreneur",
           "farmer"
         ],
         "education": [
@@ -343,16 +343,16 @@
         "birthPlace": "Mineola",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Kenneth%20Chenault.jpg",
         "occupations": [
+          "chief executive officer",
+          "businessperson",
           "venture capitalist",
           "entrepreneur",
-          "chief executive officer",
-          "lawyer",
-          "businessperson"
+          "lawyer"
         ],
         "education": [
-          "Harvard Law School",
           "The Waldorf School of Garden City",
-          "Bowdoin College"
+          "Bowdoin College",
+          "Harvard Law School"
         ],
         "employers": [
           {
@@ -436,9 +436,9 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Howard%20Buffett%20unveiled%20a%20plaque%20dedicated%20to%20himself%2C%20as%20an%20American%20philanthropist%2C%20on%20the%20Walk%20of%20the%20Brave%20in%20Kyiv%2C%20Ukraine%20on%2018%3BDecember%202023%20%28cropped%29.jpg",
         "occupations": [
           "sheriff",
-          "entrepreneur",
           "writer",
           "photographer",
+          "entrepreneur",
           "farmer"
         ],
         "education": [
@@ -476,9 +476,9 @@
           "businessperson"
         ],
         "education": [
-          "Harvard University",
           "Indian Institute of Technology Kharagpur",
-          "Harvard Business School"
+          "Harvard Business School",
+          "Harvard University"
         ],
         "employers": [
           {
@@ -539,8 +539,8 @@
         "birthPlace": "Birmingham",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Steve%20burke%20comcast%20coo.jpg",
         "occupations": [
-          "chief executive officer",
-          "businessperson"
+          "businessperson",
+          "chief executive officer"
         ],
         "education": [
           "Colgate University",
@@ -671,50 +671,6 @@
             "company": null,
             "start": "2013-05-04",
             "end": null
-          }
-        ]
-      }
-    },
-    {
-      "qid": "Q47213",
-      "name": "Warren Buffett",
-      "role_at_company": "Board Member",
-      "source_field": "board",
-      "career": {
-        "qid": "Q47213",
-        "name": "Warren Buffett",
-        "dateOfBirth": "1930-08-30",
-        "birthPlace": "Omaha",
-        "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Warren%20Buffett%20at%20the%202015%20SelectUSA%20Investment%20Summit%20%28cropped%29.jpg",
-        "occupations": [
-          "chief executive officer",
-          "shareholder",
-          "broker-dealer",
-          "financier",
-          "economist",
-          "entrepreneur"
-        ],
-        "education": [
-          "University of Pennsylvania",
-          "New York Institute of Finance",
-          "Jackson-Reed High School",
-          "University of Nebraska\u2013Lincoln",
-          "The Wharton School",
-          "Columbia Business School"
-        ],
-        "employers": [],
-        "positions": [
-          {
-            "title": "chairperson",
-            "company": null,
-            "start": "1971-01-01",
-            "end": "2026-01-01"
-          },
-          {
-            "title": "chief executive officer",
-            "company": null,
-            "start": "1971-01-01",
-            "end": "2026-01-01"
           }
         ]
       }

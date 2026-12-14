@@ -1,6 +1,6 @@
 {
   "ticker": "DASTY",
-  "fetchedAt": "2026-12-07T15:23:32.162560Z",
+  "fetchedAt": "2026-12-14T20:25:57.966710Z",
   "people": [
     {
       "qid": "Q115735422",
@@ -101,8 +101,8 @@
         "occupations": [
           "university teacher",
           "business manager",
-          "academic",
-          "computer scientist"
+          "computer scientist",
+          "academic"
         ],
         "education": [
           "University of California, Berkeley"
@@ -130,8 +130,8 @@
         "image": null,
         "occupations": [
           "biologist",
-          "physician",
-          "researcher"
+          "researcher",
+          "physician"
         ],
         "education": [
           "\u00c9cole normale sup\u00e9rieure Paris-Saclay"

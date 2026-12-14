@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-07T19:03:20.970552Z",
+  "generatedAt": "2026-12-14T20:25:57.998520Z",
   "totalPeople": 277,
   "totalTickers": 85,
-  "lastRangeFilter": "N-Z",
-  "thisRunPeople": 79,
-  "thisRunTickers": 93,
+  "lastRangeFilter": "A-G",
+  "thisRunPeople": 157,
+  "thisRunTickers": 97,
   "index": [
     {
       "qid": "Q29152660",
@@ -162,7 +162,7 @@
       "name": "Inderpal Bhandari",
       "slug": "inderpal-bhandari",
       "tickers": [
-        "WBA"
+        "AES"
       ],
       "positionsCount": 1,
       "employersCount": 2

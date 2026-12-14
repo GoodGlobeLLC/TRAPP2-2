@@ -1,6 +1,6 @@
 {
   "ticker": "BOE",
-  "fetchedAt": "2026-12-07T15:23:32.158866Z",
+  "fetchedAt": "2026-12-14T20:25:57.958856Z",
   "people": [
     {
       "qid": "Q109767256",
@@ -176,8 +176,8 @@
         "birthPlace": "Philadelphia",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/David%20Calhoun%20%28cropped%29.png",
         "occupations": [
-          "business executive",
-          "manager"
+          "manager",
+          "business executive"
         ],
         "education": [
           "Parkland High School",
@@ -349,9 +349,9 @@
         "image": null,
         "occupations": [],
         "education": [
-          "University of Connecticut School of Law",
+          "Cornell University",
           "Massachusetts Institute of Technology",
-          "Cornell University"
+          "University of Connecticut School of Law"
         ],
         "employers": [],
         "positions": []
@@ -392,8 +392,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "board member",
-          "businessperson"
+          "businessperson",
+          "board member"
         ],
         "education": [
           "Virginia Tech"
