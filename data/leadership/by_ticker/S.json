@@ -1,6 +1,6 @@
 {
   "ticker": "S",
-  "fetchedAt": "2026-12-15T01:22:10.175798Z",
+  "fetchedAt": "2026-12-21T14:54:01.950796Z",
   "people": [
     {
       "qid": "Q15728648",
@@ -15,8 +15,8 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Marcelo%20Claure%202019%20uncropped%20%28cropped%29.jpg",
         "occupations": [
           "philanthropist",
-          "technology entrepreneur",
-          "chief executive officer"
+          "chief executive officer",
+          "technology entrepreneur"
         ],
         "education": [
           "Bentley University",
@@ -38,8 +38,8 @@
         "birthPlace": "Tosu",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Masayoshi%20Son%20%28P066533-522034%2C%20cropped%29.jpg",
         "occupations": [
-          "entrepreneur",
-          "engineer"
+          "engineer",
+          "entrepreneur"
         ],
         "education": [
           "University of California, Berkeley",

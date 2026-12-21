@@ -1,6 +1,6 @@
 {
   "ticker": "WY",
-  "fetchedAt": "2026-12-15T01:22:10.179541Z",
+  "fetchedAt": "2026-12-21T14:54:01.962527Z",
   "people": [
     {
       "qid": "Q6767521",
@@ -17,20 +17,10 @@
           "chief executive officer"
         ],
         "education": [
-          "Fife High School",
-          "Syracuse University"
+          "Syracuse University",
+          "Fife High School"
         ],
         "employers": [
-          {
-            "company": "University of Connecticut",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "National Collegiate Athletic Association",
-            "start": "2010-01-01",
-            "end": null
-          },
           {
             "company": "University of Colorado",
             "start": null,
@@ -39,6 +29,16 @@
           {
             "company": "Louisiana State University",
             "start": null,
+            "end": null
+          },
+          {
+            "company": "University of Connecticut",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "National Collegiate Athletic Association",
+            "start": "2010-01-01",
             "end": null
           }
         ],

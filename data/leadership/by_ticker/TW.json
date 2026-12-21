@@ -1,6 +1,6 @@
 {
   "ticker": "TW",
-  "fetchedAt": "2026-12-15T01:22:10.177776Z",
+  "fetchedAt": "2026-12-21T14:54:01.957619Z",
   "people": [
     {
       "qid": "Q7595870",
@@ -14,8 +14,8 @@
         "birthPlace": "Philadelphia",
         "image": null,
         "occupations": [
-          "executive producer",
-          "business executive"
+          "business executive",
+          "executive producer"
         ],
         "education": [
           "University of Pennsylvania",
