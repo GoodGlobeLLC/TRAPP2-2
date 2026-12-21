@@ -1,6 +1,6 @@
 {
   "ticker": "KKR",
-  "fetchedAt": "2026-12-14T21:53:42.536844Z",
+  "fetchedAt": "2026-12-21T12:29:12.848363Z",
   "people": [
     {
       "qid": "Q1508188",
@@ -14,9 +14,9 @@
         "birthPlace": "Houston",
         "image": null,
         "occupations": [
-          "businessperson",
           "entrepreneur",
-          "financier"
+          "financier",
+          "businessperson"
         ],
         "education": [
           "Claremont McKenna College",

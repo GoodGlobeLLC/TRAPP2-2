@@ -5,11 +5,11 @@
   "birthPlace": "Yorkton",
   "image": null,
   "occupations": [
-    "film producer",
-    "director",
-    "screenwriter",
     "producer",
+    "director",
     "inventor",
+    "film producer",
+    "screenwriter",
     "film director"
   ],
   "education": [
