@@ -1,6 +1,6 @@
 {
   "ticker": "AZN",
-  "fetchedAt": "2026-12-14T20:25:57.955855Z",
+  "fetchedAt": "2026-12-28T13:00:04.910546Z",
   "people": [
     {
       "qid": "Q7141722",
@@ -14,8 +14,8 @@
         "birthPlace": "Paris",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Pascal%20Soriot%202025.jpg",
         "occupations": [
-          "veterinarian",
-          "entrepreneur"
+          "entrepreneur",
+          "veterinarian"
         ],
         "education": [
           "HEC Paris",
@@ -50,8 +50,8 @@
         "birthPlace": "Gothenburg",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Leif%20Johansson%202014-07-15%20001%20%28cropped%29.jpg",
         "occupations": [
-          "engineer",
-          "entrepreneur"
+          "entrepreneur",
+          "engineer"
         ],
         "education": [
           "Chalmers University of Technology"
@@ -97,8 +97,8 @@
         "birthPlace": "Bristol",
         "image": null,
         "occupations": [
-          "geneticist",
-          "singer-songwriter"
+          "singer-songwriter",
+          "geneticist"
         ],
         "education": [
           "University of Oxford",
@@ -136,8 +136,8 @@
         "birthPlace": "Quincy",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Sheri%20McCoy.jpg",
         "occupations": [
-          "businessperson",
-          "engineer"
+          "engineer",
+          "businessperson"
         ],
         "education": [
           "University of Massachusetts Dartmouth",
@@ -160,8 +160,8 @@
         "birthPlace": "Paris",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Pascal%20Soriot%202025.jpg",
         "occupations": [
-          "veterinarian",
-          "entrepreneur"
+          "entrepreneur",
+          "veterinarian"
         ],
         "education": [
           "HEC Paris",
@@ -218,9 +218,9 @@
         "birthPlace": "Dieuze",
         "image": null,
         "occupations": [
+          "physician",
           "biologist",
-          "researcher",
-          "physician"
+          "researcher"
         ],
         "education": [
           "\u00c9cole normale sup\u00e9rieure Paris-Saclay"
@@ -268,14 +268,19 @@
         ],
         "employers": [
           {
-            "company": "International Chamber of Commerce",
+            "company": "Skandinaviska Enskilda Banken",
             "start": null,
             "end": null
           },
           {
-            "company": "Citibank",
-            "start": "1980-01-01",
-            "end": "1982-01-01"
+            "company": "Stockholm School of Economics",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Investor",
+            "start": null,
+            "end": null
           },
           {
             "company": "Institute of International Finance",
@@ -288,22 +293,17 @@
             "end": null
           },
           {
+            "company": "International Chamber of Commerce",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "Citibank",
+            "start": "1980-01-01",
+            "end": "1982-01-01"
+          },
+          {
             "company": "S. G. Warburg & Co.",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "Skandinaviska Enskilda Banken",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "Stockholm School of Economics",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "Investor",
             "start": null,
             "end": null
           }
@@ -330,8 +330,8 @@
         "birthPlace": "Gothenburg",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Leif%20Johansson%202014-07-15%20001%20%28cropped%29.jpg",
         "occupations": [
-          "engineer",
-          "entrepreneur"
+          "entrepreneur",
+          "engineer"
         ],
         "education": [
           "Chalmers University of Technology"

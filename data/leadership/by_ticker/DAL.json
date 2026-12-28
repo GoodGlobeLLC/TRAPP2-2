@@ -1,6 +1,6 @@
 {
   "ticker": "DAL",
-  "fetchedAt": "2026-12-14T20:25:57.966193Z",
+  "fetchedAt": "2026-12-28T13:00:04.923127Z",
   "people": [
     {
       "qid": "Q32374551",
@@ -60,13 +60,13 @@
         "image": null,
         "occupations": [
           "entrepreneur",
-          "business executive",
-          "lawyer"
+          "lawyer",
+          "business executive"
         ],
         "education": [
-          "Columbia Law School",
           "Harvard University",
-          "Brooks School"
+          "Brooks School",
+          "Columbia Law School"
         ],
         "employers": [],
         "positions": [

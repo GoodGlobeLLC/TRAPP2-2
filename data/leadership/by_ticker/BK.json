@@ -1,6 +1,6 @@
 {
   "ticker": "BK",
-  "fetchedAt": "2026-12-14T20:25:57.957990Z",
+  "fetchedAt": "2026-12-28T13:00:04.913092Z",
   "people": [
     {
       "qid": "Q58214646",
@@ -15,8 +15,8 @@
         "image": null,
         "occupations": [
           "university teacher",
-          "dean",
-          "architect"
+          "architect",
+          "dean"
         ],
         "education": [],
         "employers": [],

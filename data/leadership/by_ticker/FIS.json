@@ -1,6 +1,6 @@
 {
   "ticker": "FIS",
-  "fetchedAt": "2026-12-14T20:25:57.969517Z",
+  "fetchedAt": "2026-12-28T13:00:04.928994Z",
   "people": [
     {
       "qid": "Q45022629",
@@ -17,10 +17,10 @@
           "academic"
         ],
         "education": [
-          "Spencer High School",
-          "Morehouse College",
           "University of Georgia",
-          "University of Texas at Austin"
+          "University of Texas at Austin",
+          "Spencer High School",
+          "Morehouse College"
         ],
         "employers": [],
         "positions": []

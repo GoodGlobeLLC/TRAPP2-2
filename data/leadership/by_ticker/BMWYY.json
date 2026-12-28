@@ -1,6 +1,6 @@
 {
   "ticker": "BMWYY",
-  "fetchedAt": "2026-12-14T20:25:57.958346Z",
+  "fetchedAt": "2026-12-28T13:00:04.913529Z",
   "people": [
     {
       "qid": "Q20243418",
@@ -93,14 +93,14 @@
         "birthPlace": "F\u00fcrstenwalde",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Helmut%20Panke.jpg",
         "occupations": [
-          "chairperson of the executive board",
           "physicist",
+          "chairperson of the executive board",
           "manager"
         ],
         "education": [
+          "Phillips Exeter Academy",
           "Klenze-Gymnasium Munich",
-          "LMU Munich",
-          "Phillips Exeter Academy"
+          "LMU Munich"
         ],
         "employers": [
           {

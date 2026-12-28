@@ -1,6 +1,6 @@
 {
   "ticker": "BOE",
-  "fetchedAt": "2026-12-14T20:25:57.958856Z",
+  "fetchedAt": "2026-12-28T13:00:04.914254Z",
   "people": [
     {
       "qid": "Q109767256",
@@ -14,8 +14,8 @@
         "birthPlace": "Dubuque",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ortberg-Senate%20%28cropped%29.png",
         "occupations": [
-          "businessperson",
-          "board member"
+          "board member",
+          "businessperson"
         ],
         "education": [
           "University of Iowa"
@@ -127,9 +127,9 @@
           "businessperson"
         ],
         "education": [
-          "Harvard Business School",
+          "Harvard University",
           "Amherst College",
-          "Harvard University"
+          "Harvard Business School"
         ],
         "employers": [
           {
@@ -313,8 +313,8 @@
         "birthPlace": "Canastota",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Giambastiani%20-%2027%20Feb%2007.jpg",
         "occupations": [
-          "submariner",
-          "military officer"
+          "military officer",
+          "submariner"
         ],
         "education": [
           "United States Naval Academy"
@@ -349,8 +349,8 @@
         "image": null,
         "occupations": [],
         "education": [
-          "Cornell University",
           "Massachusetts Institute of Technology",
+          "Cornell University",
           "University of Connecticut School of Law"
         ],
         "employers": [],
@@ -392,8 +392,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "businessperson",
-          "board member"
+          "board member",
+          "businessperson"
         ],
         "education": [
           "Virginia Tech"

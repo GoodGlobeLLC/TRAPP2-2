@@ -1,6 +1,6 @@
 {
   "ticker": "CHTR",
-  "fetchedAt": "2026-12-14T20:25:57.962394Z",
+  "fetchedAt": "2026-12-28T13:00:04.918840Z",
   "people": [
     {
       "qid": "Q114704965",
@@ -111,8 +111,8 @@
         "image": null,
         "occupations": [],
         "education": [
-          "Washington and Lee University",
-          "Harvard University"
+          "Harvard University",
+          "Washington and Lee University"
         ],
         "employers": [],
         "positions": []
@@ -151,8 +151,8 @@
         "image": null,
         "occupations": [],
         "education": [
-          "Stanford University",
-          "Harvard Business School"
+          "Harvard Business School",
+          "Stanford University"
         ],
         "employers": [],
         "positions": []
@@ -171,8 +171,8 @@
         "image": null,
         "occupations": [],
         "education": [
-          "University of Virginia",
           "Princeton University",
+          "University of Virginia",
           "University of Mississippi"
         ],
         "employers": [],
@@ -263,17 +263,17 @@
         ],
         "employers": [
           {
+            "company": "Barnes & Noble",
+            "start": null,
+            "end": null
+          },
+          {
             "company": "Electronic Arts",
             "start": null,
             "end": null
           },
           {
             "company": "Starbucks",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "Barnes & Noble",
             "start": null,
             "end": null
           }
@@ -293,15 +293,15 @@
         "birthPlace": "Milford",
         "image": null,
         "occupations": [
-          "business executive",
           "entrepreneur",
+          "business executive",
           "publisher"
         ],
         "education": [
-          "Johns Hopkins University",
-          "New York University Tandon School of Engineering",
           "Yale School of Engineering and Applied Science",
           "Hopkins School",
+          "Johns Hopkins University",
+          "New York University Tandon School of Engineering",
           "New York University",
           "Yale University"
         ],

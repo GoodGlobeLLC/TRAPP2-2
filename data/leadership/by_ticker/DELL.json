@@ -1,6 +1,6 @@
 {
   "ticker": "DELL",
-  "fetchedAt": "2026-12-14T20:25:57.967039Z",
+  "fetchedAt": "2026-12-28T13:00:04.924364Z",
   "people": [
     {
       "qid": "Q218630",
@@ -15,10 +15,10 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Dell%202010.jpg",
         "occupations": [
           "philanthropist",
-          "computer scientist",
+          "chief executive officer",
           "financier",
           "investor",
-          "chief executive officer",
+          "computer scientist",
           "entrepreneur",
           "businessperson"
         ],
@@ -74,11 +74,11 @@
           "business executive"
         ],
         "education": [
-          "Northwestern University",
-          "Tufts University",
           "Tufts University School of Engineering",
           "Tower Hill School",
-          "Kellogg School of Management"
+          "Kellogg School of Management",
+          "Northwestern University",
+          "Tufts University"
         ],
         "employers": [
           {
@@ -113,10 +113,10 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Dell%202010.jpg",
         "occupations": [
           "philanthropist",
-          "computer scientist",
+          "chief executive officer",
           "financier",
           "investor",
-          "chief executive officer",
+          "computer scientist",
           "entrepreneur",
           "businessperson"
         ],
@@ -214,8 +214,8 @@
         "birthPlace": null,
         "image": null,
         "occupations": [
-          "board member",
-          "businessperson"
+          "businessperson",
+          "board member"
         ],
         "education": [
           "Stanford Graduate School of Business",
@@ -266,10 +266,10 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Michael%20Dell%202010.jpg",
         "occupations": [
           "philanthropist",
-          "computer scientist",
+          "chief executive officer",
           "financier",
           "investor",
-          "chief executive officer",
+          "computer scientist",
           "entrepreneur",
           "businessperson"
         ],
