@@ -1,6 +1,6 @@
 {
   "ticker": "MRNA",
-  "fetchedAt": "2026-12-21T12:29:12.852519Z",
+  "fetchedAt": "2026-12-28T13:48:33.734283Z",
   "people": [
     {
       "qid": "Q90959587",
@@ -14,8 +14,8 @@
         "birthPlace": "Marseille",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Stephane%20Bancel.png",
         "occupations": [
-          "chief executive officer",
-          "businessperson"
+          "businessperson",
+          "chief executive officer"
         ],
         "education": [
           "\u00c9cole Centrale Paris",
@@ -77,14 +77,14 @@
         "birthPlace": "Beirut",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Noubar%20Afeyan%20at%20Global%20Innovation%20Forum%202022%2C%20Yerevan%2C%20Armenia%20by%20Xelgen.jpg",
         "occupations": [
-          "entrepreneur",
-          "donor",
+          "businessperson",
           "inventor",
-          "businessperson"
+          "entrepreneur",
+          "donor"
         ],
         "education": [
-          "Massachusetts Institute of Technology",
-          "McGill University"
+          "McGill University",
+          "Massachusetts Institute of Technology"
         ],
         "employers": [],
         "positions": []
@@ -169,18 +169,18 @@
         "birthPlace": "Albany",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Robert%20Langer.jpg",
         "occupations": [
-          "biochemist",
+          "chemical engineer",
           "university teacher",
           "biotechnologist",
-          "chemical engineer",
+          "biochemist",
           "engineer",
           "inventor"
         ],
         "education": [
-          "Cornell University",
-          "Massachusetts Institute of Technology",
           "The Milne School",
-          "Cornell University College of Engineering"
+          "Cornell University College of Engineering",
+          "Cornell University",
+          "Massachusetts Institute of Technology"
         ],
         "employers": [
           {
@@ -210,8 +210,8 @@
         "image": null,
         "occupations": [
           "professor",
-          "physician",
-          "researcher"
+          "researcher",
+          "physician"
         ],
         "education": [
           "Hebrew Reali School",
@@ -225,17 +225,17 @@
             "end": null
           },
           {
+            "company": "University of Pennsylvania",
+            "start": null,
+            "end": null
+          },
+          {
             "company": "Sanofi",
             "start": null,
             "end": null
           },
           {
             "company": "GSK",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "University of Pennsylvania",
             "start": null,
             "end": null
           }
@@ -255,8 +255,8 @@
         "birthPlace": "Marseille",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Stephane%20Bancel.png",
         "occupations": [
-          "chief executive officer",
-          "businessperson"
+          "businessperson",
+          "chief executive officer"
         ],
         "education": [
           "\u00c9cole Centrale Paris",
@@ -303,11 +303,11 @@
           "researcher"
         ],
         "education": [
-          "Universit\u00e9 libre de Bruxelles",
-          "Harvard Medical School",
           "Tufts University School of Medicine",
           "Mohammed V high school",
-          "International Institute for Management Development"
+          "International Institute for Management Development",
+          "Universit\u00e9 libre de Bruxelles",
+          "Harvard Medical School"
         ],
         "employers": [
           {
