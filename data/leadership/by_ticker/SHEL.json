@@ -1,6 +1,6 @@
 {
   "ticker": "SHEL",
-  "fetchedAt": "2026-12-21T14:54:01.951765Z",
+  "fetchedAt": "2026-12-28T16:13:39.946039Z",
   "people": [
     {
       "qid": "Q113988833",
@@ -179,8 +179,8 @@
         "occupations": [
           "finance minister",
           "university teacher",
-          "banker",
           "economist",
+          "banker",
           "politician"
         ],
         "education": [

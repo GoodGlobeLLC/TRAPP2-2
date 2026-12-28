@@ -1,6 +1,6 @@
 {
   "ticker": "TSN",
-  "fetchedAt": "2026-12-21T14:54:01.956971Z",
+  "fetchedAt": "2026-12-28T16:13:39.951223Z",
   "people": [
     {
       "qid": "Q114819469",
@@ -263,10 +263,10 @@
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Governor%20Mike%20Beebe.jpg",
         "occupations": [
           "prosecutor",
+          "lawyer",
           "politician",
-          "governor",
           "jurist",
-          "lawyer"
+          "governor"
         ],
         "education": [
           "University of Arkansas School of Law",

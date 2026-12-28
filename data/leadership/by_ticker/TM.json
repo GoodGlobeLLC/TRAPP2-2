@@ -1,6 +1,6 @@
 {
   "ticker": "TM",
-  "fetchedAt": "2026-12-21T14:54:01.955940Z",
+  "fetchedAt": "2026-12-28T16:13:39.950315Z",
   "people": [
     {
       "qid": "Q108777264",
@@ -41,10 +41,10 @@
         "birthPlace": "Nagoya",
         "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Akio%20Toyoda%20cropped%201%20Mark%20Templin%20and%20Akio%20Toyoda%2020110818%202.jpg",
         "occupations": [
+          "field hockey player",
           "industrialist",
           "business executive",
           "racing automobile driver",
-          "field hockey player",
           "racing driver",
           "entrepreneur"
         ],
