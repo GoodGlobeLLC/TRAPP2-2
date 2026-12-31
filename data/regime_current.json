@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "regime": "neutral",
   "confidence": 0.981,
   "scores": {
@@ -100,93 +100,5 @@
       "n_components": 3
     }
   },
-  "computed_at": "2026-12-30T21:33:40+00:00",
-  "transitions": {
-    "1_step": {
-      "expansion": 0.1625,
-      "risk_on_melt_up": 0.0125,
-      "inflation_shock": 0.0125,
-      "recession_fear": 0.0125,
-      "risk_off": 0.0625,
-      "neutral": 0.7375
-    },
-    "5_step": {
-      "expansion": 0.303,
-      "risk_on_melt_up": 0.0882,
-      "inflation_shock": 0.0268,
-      "recession_fear": 0.0268,
-      "risk_off": 0.0879,
-      "neutral": 0.4673
-    },
-    "20_step": {
-      "expansion": 0.2992,
-      "risk_on_melt_up": 0.1525,
-      "inflation_shock": 0.0285,
-      "recession_fear": 0.0285,
-      "risk_off": 0.0832,
-      "neutral": 0.408
-    }
-  },
-  "stationary": {
-    "expansion": 0.2986,
-    "risk_on_melt_up": 0.1548,
-    "inflation_shock": 0.0286,
-    "recession_fear": 0.0286,
-    "risk_off": 0.0831,
-    "neutral": 0.4064
-  },
-  "expected_persistence_days": 3.8,
-  "transition_matrix": [
-    [
-      0.6885,
-      0.0328,
-      0.0164,
-      0.0164,
-      0.0164,
-      0.2295
-    ],
-    [
-      0.0811,
-      0.8108,
-      0.027,
-      0.027,
-      0.027,
-      0.027
-    ],
-    [
-      0.1667,
-      0.1667,
-      0.1667,
-      0.1667,
-      0.1667,
-      0.1667
-    ],
-    [
-      0.1667,
-      0.1667,
-      0.1667,
-      0.1667,
-      0.1667,
-      0.1667
-    ],
-    [
-      0.0588,
-      0.0588,
-      0.0588,
-      0.0588,
-      0.4706,
-      0.2941
-    ],
-    [
-      0.1625,
-      0.0125,
-      0.0125,
-      0.0125,
-      0.0625,
-      0.7375
-    ]
-  ],
-  "transition_observation_count": 171,
-  "transition_warning": null,
-  "transitions_computed_at": "2026-12-30T21:33:40+00:00"
+  "computed_at": "2026-12-31T01:08:15+00:00"
 }
