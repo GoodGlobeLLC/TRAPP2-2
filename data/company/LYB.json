@@ -1,7 +1,7 @@
 {
   "ticker": "LYB",
   "qid": "Q899255",
-  "fetchedAt": "2026-12-01T18:57:18.895624Z",
+  "fetchedAt": "2027-01-01T09:22:17.157259Z",
   "source": "wikidata",
   "name": "LyondellBasell",
   "description": "chemical company",
@@ -11,7 +11,12 @@
   "employees": null,
   "industry": null,
   "headquarters": "Houston",
-  "executives": [],
+  "executives": [
+    {
+      "name": "Peter Vanacker",
+      "role": "Chief Executive Officer"
+    }
+  ],
   "board": [],
   "founders": [],
   "products": [

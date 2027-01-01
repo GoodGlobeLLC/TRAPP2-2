@@ -1,110 +1,23 @@
 {
   "ticker": "DELL",
-  "qid": "Q30873",
-  "fetchedAt": "2026-11-01T09:25:07.248369Z",
+  "qid": "Q2075464",
+  "fetchedAt": "2027-01-01T09:33:58.027108Z",
   "source": "wikidata",
-  "name": "Dell",
-  "description": "American multinational computer technology corporation",
-  "website": "https://www.dell.com/",
-  "isin": "US24703L1036",
-  "inception": "1989-05-03",
-  "employees": 165000,
-  "industry": "computer hardware industry",
-  "headquarters": "Round Rock",
-  "executives": [
-    {
-      "name": "Michael Dell",
-      "role": "Chief Executive Officer"
-    }
-  ],
-  "board": [
-    {
-      "name": "Bill Green",
-      "role": "Board Member"
-    },
-    {
-      "name": "Ellen Kullman",
-      "role": "Board Member"
-    },
-    {
-      "name": "Michael Dell",
-      "role": "Board Member"
-    },
-    {
-      "name": "David Grain",
-      "role": "Board Member"
-    },
-    {
-      "name": "Egon Durban",
-      "role": "Board Member"
-    },
-    {
-      "name": "Lynn Vojvodich",
-      "role": "Board Member"
-    },
-    {
-      "name": "Simon Patterson",
-      "role": "Board Member"
-    },
-    {
-      "name": "David Dorman",
-      "role": "Board Member"
-    }
-  ],
+  "name": "Dell Publishing",
+  "description": "American publisher of books, magazines and comic books",
+  "website": "http://bantam-dell.atrandom.com/",
+  "isin": null,
+  "inception": "1921-01-01",
+  "employees": null,
+  "industry": null,
+  "headquarters": "New York City",
+  "executives": [],
+  "board": [],
   "founders": [
     {
-      "name": "Michael Dell"
+      "name": "George T. Delacorte Jr."
     }
   ],
-  "products": [
-    {
-      "name": "server computer"
-    },
-    {
-      "name": "data storage medium"
-    },
-    {
-      "name": "computer system"
-    },
-    {
-      "name": "peripheral"
-    },
-    {
-      "name": "desktop computer"
-    },
-    {
-      "name": "networking hardware"
-    },
-    {
-      "name": "sound card"
-    },
-    {
-      "name": "smartphone"
-    },
-    {
-      "name": "computer mouse"
-    },
-    {
-      "name": "software"
-    },
-    {
-      "name": "computer keyboard"
-    },
-    {
-      "name": "motherboard"
-    },
-    {
-      "name": "computer monitor"
-    },
-    {
-      "name": "laptop"
-    },
-    {
-      "name": "printer"
-    },
-    {
-      "name": "computer"
-    }
-  ],
+  "products": [],
   "countries": []
 }

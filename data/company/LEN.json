@@ -1,7 +1,7 @@
 {
   "ticker": "LEN",
   "qid": "Q14799",
-  "fetchedAt": "2026-10-01T09:04:59.782100Z",
+  "fetchedAt": "2027-01-01T09:43:55.565405Z",
   "source": "wikidata",
   "name": "Lenovo",
   "description": "Chinese multinational technology company established in 1984",
@@ -10,7 +10,7 @@
   "inception": "1984-01-01",
   "employees": 77000,
   "industry": "computer hardware industry",
-  "headquarters": "Beijing",
+  "headquarters": null,
   "executives": [
     {
       "name": "Yang Yuanqing",
@@ -25,25 +25,19 @@
   ],
   "products": [
     {
-      "name": "tablet computer"
-    },
-    {
-      "name": "server"
-    },
-    {
-      "name": "computer storage media"
-    },
-    {
       "name": "consumer electronics"
     },
     {
       "name": "peripheral"
     },
     {
-      "name": "netbook"
+      "name": "tablet computer"
     },
     {
-      "name": "smartphone"
+      "name": "computer storage media"
+    },
+    {
+      "name": "netbook"
     },
     {
       "name": "image scanner"
@@ -52,10 +46,13 @@
       "name": "desktop computer"
     },
     {
+      "name": "server"
+    },
+    {
       "name": "television set"
     },
     {
-      "name": "laptop"
+      "name": "smartphone"
     },
     {
       "name": "software"
@@ -64,10 +61,13 @@
       "name": "computer hardware"
     },
     {
-      "name": "television"
+      "name": "laptop"
     },
     {
       "name": "printer"
+    },
+    {
+      "name": "television"
     },
     {
       "name": "computer"

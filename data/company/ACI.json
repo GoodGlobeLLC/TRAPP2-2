@@ -1,19 +1,76 @@
 {
   "ticker": "ACI",
-  "qid": "Q4650685",
-  "fetchedAt": "2026-09-01T07:48:29.291606Z",
+  "qid": "Q2831861",
+  "fetchedAt": "2027-01-01T09:54:55.862936Z",
   "source": "wikidata",
-  "name": "ACI Worldwide",
-  "description": "American payment systems company",
-  "website": "https://www.aciworldwide.com/",
-  "isin": "US0044981019",
-  "inception": "1975-01-01",
-  "employees": null,
-  "industry": null,
-  "headquarters": "Miami",
+  "name": "Albertsons",
+  "description": "American grocery chain",
+  "website": "https://albertsonscompanies.com/home/default.aspx",
+  "isin": "US0130911037",
+  "inception": "1939-07-21",
+  "employees": 250000,
+  "industry": "retail",
+  "headquarters": "Boise",
   "executives": [],
-  "board": [],
-  "founders": [],
+  "board": [
+    {
+      "name": "Scott Wille",
+      "role": "Board Member"
+    },
+    {
+      "name": "Alan Schumacher",
+      "role": "Board Member"
+    },
+    {
+      "name": "Hersch Klaff",
+      "role": "Board Member"
+    },
+    {
+      "name": "Allen Gibson",
+      "role": "Board Member"
+    },
+    {
+      "name": "Kim Fennebresque",
+      "role": "Board Member"
+    },
+    {
+      "name": "Shant Babikian",
+      "role": "Board Member"
+    },
+    {
+      "name": "Chan Galbato",
+      "role": "Board Member"
+    },
+    {
+      "name": "Vivek Sankaran",
+      "role": "Board Member"
+    },
+    {
+      "name": "Mary Beth West",
+      "role": "Board Member"
+    },
+    {
+      "name": "Sharon Allen",
+      "role": "Board Member"
+    },
+    {
+      "name": "Jim Donald",
+      "role": "Board Member"
+    },
+    {
+      "name": "B. Kevin Turner",
+      "role": "Board Member"
+    }
+  ],
+  "founders": [
+    {
+      "name": "Joe Albertson"
+    }
+  ],
   "products": [],
-  "countries": []
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
 }

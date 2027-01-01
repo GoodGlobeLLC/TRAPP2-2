@@ -1,32 +1,19 @@
 {
   "ticker": "U",
-  "qid": "Q7875835",
-  "fetchedAt": "2026-09-01T07:47:32.766418Z",
+  "qid": "Q905695",
+  "fetchedAt": "2027-01-01T09:52:45.942514Z",
   "source": "wikidata",
-  "name": "US Airways Group",
-  "description": "airline holding company",
-  "website": "http://www.usairways.com/",
+  "name": "Q905695",
+  "description": "database of protein sequence and functional information",
+  "website": "https://www.uniprot.org/",
   "isin": null,
-  "inception": "1983-01-01",
+  "inception": null,
   "employees": null,
-  "industry": "air transport",
-  "headquarters": "Crystal City",
-  "executives": [
-    {
-      "name": "Doug Parker",
-      "role": "Chief Executive Officer"
-    },
-    {
-      "name": "Scott Kirby",
-      "role": "Chairperson"
-    }
-  ],
+  "industry": null,
+  "headquarters": null,
+  "executives": [],
   "board": [],
   "founders": [],
-  "products": [
-    {
-      "name": "airline"
-    }
-  ],
+  "products": [],
   "countries": []
 }

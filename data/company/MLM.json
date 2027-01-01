@@ -1,14 +1,14 @@
 {
   "ticker": "MLM",
   "qid": "Q7039148",
-  "fetchedAt": "2026-10-01T09:03:56.987430Z",
+  "fetchedAt": "2027-01-01T09:43:09.343655Z",
   "source": "wikidata",
   "name": "M.L.M.",
   "description": "Intelligence heritage center in Israel",
   "website": "https://www.intelligence.org.il/",
   "isin": null,
   "inception": "1985-01-01",
-  "employees": 15,
+  "employees": 6,
   "industry": null,
   "headquarters": "Israel Intelligence Memorial",
   "executives": [],
@@ -16,10 +16,10 @@
   "founders": [],
   "products": [
     {
-      "name": "magazine"
+      "name": "video recording"
     },
     {
-      "name": "video recording"
+      "name": "magazine"
     },
     {
       "name": "book"

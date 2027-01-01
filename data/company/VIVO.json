@@ -1,7 +1,7 @@
 {
   "ticker": "VIVO",
   "qid": "Q18301787",
-  "fetchedAt": "2026-11-01T09:25:27.956212Z",
+  "fetchedAt": "2027-01-01T09:34:08.659407Z",
   "source": "wikidata",
   "name": "vivo",
   "description": "Chinese consumer electronics manufacturer",
@@ -23,10 +23,10 @@
   ],
   "products": [
     {
-      "name": "software"
+      "name": "smartphone"
     },
     {
-      "name": "smartphone"
+      "name": "software"
     },
     {
       "name": "online service provider"

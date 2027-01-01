@@ -1,7 +1,7 @@
 {
   "ticker": "TSN",
   "qid": "Q1325987",
-  "fetchedAt": "2026-11-01T09:19:04.002086Z",
+  "fetchedAt": "2027-01-01T09:31:16.721999Z",
   "source": "wikidata",
   "name": "Tyson Foods",
   "description": "food manufacturing company",
@@ -11,7 +11,12 @@
   "employees": 133000,
   "industry": "meatpacking industry",
   "headquarters": "Springdale",
-  "executives": [],
+  "executives": [
+    {
+      "name": "Jeff Schomburger",
+      "role": "Chief Executive Officer"
+    }
+  ],
   "board": [
     {
       "name": "Barbara Tyson",
@@ -69,6 +74,9 @@
   ],
   "products": [
     {
+      "name": "fast food"
+    },
+    {
       "name": "meat"
     },
     {
@@ -76,9 +84,6 @@
     },
     {
       "name": "poultry"
-    },
-    {
-      "name": "fast food"
     }
   ],
   "countries": []

@@ -1,17 +1,26 @@
 {
   "ticker": "CRTO",
   "qid": "Q2814507",
-  "fetchedAt": "2026-09-01T07:45:15.936959Z",
+  "fetchedAt": "2027-01-01T09:50:04.066248Z",
   "source": "wikidata",
   "name": "Criteo",
-  "description": "French advertising company",
+  "description": "commerce intelligence and advertising technology company",
   "website": "https://www.criteo.com",
-  "isin": "US2267181046",
+  "isin": "LU3433852426",
   "inception": "2005-01-01",
   "employees": null,
   "industry": "IT systems and software consulting",
   "headquarters": "Paris",
-  "executives": [],
+  "executives": [
+    {
+      "name": "Michael Komasinski",
+      "role": "Chief Executive Officer"
+    },
+    {
+      "name": "Megan Clarken",
+      "role": "Chief Executive Officer"
+    }
+  ],
   "board": [],
   "founders": [
     {

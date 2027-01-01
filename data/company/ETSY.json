@@ -1,7 +1,7 @@
 {
   "ticker": "ETSY",
   "qid": "Q1353939",
-  "fetchedAt": "2026-10-01T08:53:42.214957Z",
+  "fetchedAt": "2027-01-01T09:37:14.007955Z",
   "source": "wikidata",
   "name": "Q1353939",
   "description": "American e-commerce company",
@@ -22,7 +22,11 @@
     }
   ],
   "board": [],
-  "founders": [],
+  "founders": [
+    {
+      "name": "Jared S Tarbell"
+    }
+  ],
   "products": [],
   "countries": []
 }

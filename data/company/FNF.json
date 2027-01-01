@@ -1,7 +1,7 @@
 {
   "ticker": "FNF",
   "qid": "Q5446791",
-  "fetchedAt": "2026-10-01T09:06:38.818172Z",
+  "fetchedAt": "2027-01-01T09:45:08.122177Z",
   "source": "wikidata",
   "name": "Fidelity National Financial",
   "description": "American financial services company",
@@ -10,7 +10,7 @@
   "inception": "1847-01-01",
   "employees": null,
   "industry": null,
-  "headquarters": null,
+  "headquarters": "Jacksonville",
   "executives": [],
   "board": [],
   "founders": [],

@@ -1,10 +1,10 @@
 {
   "ticker": "S",
   "qid": "Q301965",
-  "fetchedAt": "2026-09-01T07:46:10.813106Z",
+  "fetchedAt": "2027-01-01T09:51:03.758558Z",
   "source": "wikidata",
   "name": "Sprint Corporation",
-  "description": "former US American telecommunication company",
+  "description": "former American telecommunication company",
   "website": "http://www.sprint.com/",
   "isin": "US8520611000",
   "inception": "1899-01-01",
@@ -28,5 +28,9 @@
       "name": "software"
     }
   ],
-  "countries": []
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
 }

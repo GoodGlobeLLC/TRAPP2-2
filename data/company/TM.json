@@ -1,7 +1,7 @@
 {
   "ticker": "TM",
   "qid": "Q53268",
-  "fetchedAt": "2026-12-01T19:12:00.432246Z",
+  "fetchedAt": "2027-01-01T09:26:15.268168Z",
   "source": "wikidata",
   "name": "Toyota",
   "description": "Japanese multinational automotive manufacturer",
@@ -29,10 +29,10 @@
   ],
   "products": [
     {
-      "name": "light commercial vehicle"
+      "name": "car"
     },
     {
-      "name": "car"
+      "name": "light commercial vehicle"
     }
   ],
   "countries": [

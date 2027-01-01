@@ -1,7 +1,7 @@
 {
   "ticker": "BRK.B",
   "qid": "Q217583",
-  "fetchedAt": "2026-12-01T18:41:21.065211Z",
+  "fetchedAt": "2027-01-01T09:19:53.926236Z",
   "source": "wikidata",
   "name": "Berkshire Hathaway",
   "description": "American multinational conglomerate holding company",
@@ -9,7 +9,7 @@
   "isin": "US0846701086",
   "inception": "1955-01-01",
   "employees": 360000,
-  "industry": "aircraft industry",
+  "industry": "insurance",
   "headquarters": "Omaha",
   "executives": [
     {
@@ -23,15 +23,7 @@
   ],
   "board": [
     {
-      "name": "Charlotte M. Guyman",
-      "role": "Board Member"
-    },
-    {
-      "name": "Greg Abel",
-      "role": "Board Member"
-    },
-    {
-      "name": "Walter Scott Jr.",
+      "name": "Kenneth Chenault",
       "role": "Board Member"
     },
     {
@@ -44,14 +36,6 @@
     },
     {
       "name": "Ronald Olson",
-      "role": "Board Member"
-    },
-    {
-      "name": "Charlie Munger",
-      "role": "Board Member"
-    },
-    {
-      "name": "Kenneth Chenault",
       "role": "Board Member"
     },
     {
@@ -75,6 +59,10 @@
       "role": "Board Member"
     },
     {
+      "name": "Charlie Munger",
+      "role": "Board Member"
+    },
+    {
       "name": "Wallace R. Weitz",
       "role": "Board Member"
     },
@@ -91,7 +79,15 @@
       "role": "Board Member"
     },
     {
-      "name": "Warren Buffett",
+      "name": "Charlotte M. Guyman",
+      "role": "Board Member"
+    },
+    {
+      "name": "Greg Abel",
+      "role": "Board Member"
+    },
+    {
+      "name": "Walter Scott Jr.",
       "role": "Board Member"
     }
   ],

@@ -1,7 +1,7 @@
 {
   "ticker": "LHX",
   "qid": "Q30291091",
-  "fetchedAt": "2026-11-01T09:29:25.736838Z",
+  "fetchedAt": "2027-01-01T09:35:47.266405Z",
   "source": "wikidata",
   "name": "L3Harris Technologies",
   "description": "company in Melbourne, United States",
@@ -9,7 +9,7 @@
   "isin": "US5024311095",
   "inception": "2019-06-29",
   "employees": null,
-  "industry": "geospatial industry",
+  "industry": "defence industry",
   "headquarters": "Melbourne",
   "executives": [],
   "board": [],

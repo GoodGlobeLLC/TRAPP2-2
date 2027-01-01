@@ -1,16 +1,16 @@
 {
   "ticker": "WMG",
   "qid": "Q21077",
-  "fetchedAt": "2026-09-01T07:44:14.178144Z",
+  "fetchedAt": "2027-01-01T09:49:04.300922Z",
   "source": "wikidata",
-  "name": "Warner Music Group",
+  "name": "Q21077",
   "description": "American multinational entertainment and record label conglomerate",
   "website": "https://www.wmg.com/",
   "isin": "US9345502036",
   "inception": "1958-04-06",
   "employees": 4520,
   "industry": "music industry",
-  "headquarters": "Paramount Plaza",
+  "headquarters": "New York City",
   "executives": [
     {
       "name": "Stephen Cooper",

@@ -1,15 +1,15 @@
 {
   "ticker": "SONY",
   "qid": "Q41187",
-  "fetchedAt": "2026-09-01T07:44:06.884842Z",
+  "fetchedAt": "2027-01-01T09:48:56.449996Z",
   "source": "wikidata",
-  "name": "Sony Group",
+  "name": "Sony",
   "description": "Japanese multinational conglomerate corporation",
   "website": "https://www.sony.co.in/",
   "isin": "JP3435000009",
   "inception": "1946-05-07",
   "employees": 112300,
-  "industry": "electronics industry",
+  "industry": "electrical industry",
   "headquarters": "Minato",
   "executives": [
     {
@@ -28,32 +28,36 @@
   ],
   "products": [
     {
-      "name": "telecommunications device"
-    },
-    {
-      "name": "consumer electronics"
-    },
-    {
       "name": "Sony Alpha"
     },
     {
       "name": "single-lens reflex camera"
     },
     {
-      "name": "video game"
+      "name": "telecommunications device"
     },
     {
-      "name": "semiconductor"
+      "name": "consumer electronics"
     },
     {
       "name": "photocopier"
     },
     {
+      "name": "video game"
+    },
+    {
       "name": "software"
+    },
+    {
+      "name": "semiconductor"
     },
     {
       "name": "computer hardware"
     }
   ],
-  "countries": []
+  "countries": [
+    {
+      "name": "worldwide"
+    }
+  ]
 }

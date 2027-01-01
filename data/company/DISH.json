@@ -1,7 +1,7 @@
 {
   "ticker": "DISH",
   "qid": "Q1199757",
-  "fetchedAt": "2026-10-01T08:57:27.670133Z",
+  "fetchedAt": "2027-01-01T09:39:00.144985Z",
   "source": "wikidata",
   "name": "Dish",
   "description": "direct broadcast satellite & streaming TV company",
@@ -26,5 +26,9 @@
       "name": "satellite television"
     }
   ],
-  "countries": []
+  "countries": [
+    {
+      "name": "United States"
+    }
+  ]
 }

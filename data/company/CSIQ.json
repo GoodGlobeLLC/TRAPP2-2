@@ -1,7 +1,7 @@
 {
   "ticker": "CSIQ",
   "qid": "Q1032353",
-  "fetchedAt": "2026-10-01T08:58:17.488073Z",
+  "fetchedAt": "2027-01-01T09:39:36.362191Z",
   "source": "wikidata",
   "name": "Canadian Solar",
   "description": "company that manufactures solar PV modules and runs large scale solar projects",
@@ -15,5 +15,9 @@
   "board": [],
   "founders": [],
   "products": [],
-  "countries": []
+  "countries": [
+    {
+      "name": "worldwide"
+    }
+  ]
 }

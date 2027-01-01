@@ -1,7 +1,7 @@
 {
   "ticker": "TENB",
   "qid": "Q55948312",
-  "fetchedAt": "2026-09-01T07:46:43.507034Z",
+  "fetchedAt": "2027-01-01T09:51:48.840967Z",
   "source": "wikidata",
   "name": "Tenable Network Security",
   "description": "software company",
@@ -16,10 +16,10 @@
   "founders": [],
   "products": [
     {
-      "name": "software"
+      "name": "Nessus"
     },
     {
-      "name": "Nessus"
+      "name": "software"
     }
   ],
   "countries": []
